@@ -19,6 +19,13 @@ public class Ticket {
     // PENDING, APPROVED, REJECTED
     private String status = "PENDING"; 
 
+    @Column(name = "requested_by")
+    private String requestedBy;
+
+    // Don't forget to add the Getter and Setter for this!
+    public String getRequestedBy() { return requestedBy; }
+    public void setRequestedBy(String requestedBy) { this.requestedBy = requestedBy; }
+
     // Getters and Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
